@@ -31,7 +31,7 @@ docker build \
 ## Install
 
 ```
-go get github.com/dentech-floss/revision@v0.1.0
+go get github.com/dentech-floss/revision@v0.1.3
 ```
 
 ## Usage
